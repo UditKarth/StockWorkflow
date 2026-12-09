@@ -1,21 +1,20 @@
 {
-  "lastUpdated": "2026-12-09 06:21:11 UTC",
+  "lastUpdated": "2026-12-09 21:58:53 UTC",
   "stocks": [
     {
       "ticker": "AAPL",
       "companyName": "Apple Inc.",
-      "currentPrice": 354.05,
-      "dayChange": 3.42,
-      "dayChangePercent": 0.98,
-      "previousClose": 349.46,
-      "changeFromClose": 4.59,
-      "changeFromClosePercent": 1.31,
-      "volume": 37178375,
+      "currentPrice": 352.27,
+      "dayChange": -1.29,
+      "dayChangePercent": -0.36,
+      "previousClose": 354.05,
+      "changeFromClose": -1.78,
+      "changeFromClosePercent": -0.5,
+      "volume": 30174252,
       "fiftyTwoWeekHigh": 360.83,
       "fiftyTwoWeekLow": 243.42,
-      "marketOpen": true,
+      "marketOpen": false,
       "historicalData": [
-        347.1,
         343.83,
         348.91,
         344.63,
@@ -44,10 +43,10 @@
         346.85,
         345.87,
         349.46,
-        354.05
+        354.05,
+        352.27
       ],
       "historicalDates": [
-        "2026-10-27",
         "2026-10-28",
         "2026-10-29",
         "2026-10-30",
@@ -76,24 +75,24 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ]
     },
     {
       "ticker": "MSFT",
       "companyName": "Microsoft Corporation",
-      "currentPrice": 476.88,
-      "dayChange": 14.7,
-      "dayChangePercent": 3.18,
-      "previousClose": 458.57,
-      "changeFromClose": 18.31,
-      "changeFromClosePercent": 3.99,
-      "volume": 26398709,
+      "currentPrice": 457.89,
+      "dayChange": -7.86,
+      "dayChangePercent": -1.69,
+      "previousClose": 476.88,
+      "changeFromClose": -18.99,
+      "changeFromClosePercent": -3.98,
+      "volume": 25780847,
       "fiftyTwoWeekHigh": 559.15,
       "fiftyTwoWeekLow": 349.2,
-      "marketOpen": true,
+      "marketOpen": false,
       "historicalData": [
-        531.33,
         531.01,
         530.14,
         521.91,
@@ -122,10 +121,10 @@
         467.11,
         450.0,
         458.57,
-        476.88
+        476.88,
+        457.89
       ],
       "historicalDates": [
-        "2026-10-27",
         "2026-10-28",
         "2026-10-29",
         "2026-10-30",
@@ -154,24 +153,24 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ]
     },
     {
       "ticker": "GOOGL",
       "companyName": "Alphabet Inc.",
-      "currentPrice": 284.55,
-      "dayChange": -5.08,
-      "dayChangePercent": -1.75,
-      "previousClose": 287.75,
-      "changeFromClose": -3.2,
-      "changeFromClosePercent": -1.11,
-      "volume": 29857520,
+      "currentPrice": 282.54,
+      "dayChange": -1.85,
+      "dayChangePercent": -0.65,
+      "previousClose": 284.55,
+      "changeFromClose": -2.01,
+      "changeFromClosePercent": -0.71,
+      "volume": 29635912,
       "fiftyTwoWeekHigh": 408.61,
       "fiftyTwoWeekLow": 262.73,
-      "marketOpen": true,
+      "marketOpen": false,
       "historicalData": [
-        320.58,
         324.89,
         283.82,
         279.84,
@@ -200,10 +199,10 @@
         291.71,
         285.39,
         287.75,
-        284.55
+        284.55,
+        282.54
       ],
       "historicalDates": [
-        "2026-10-27",
         "2026-10-28",
         "2026-10-29",
         "2026-10-30",
@@ -232,24 +231,24 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ]
     },
     {
       "ticker": "TSLA",
       "companyName": "Tesla, Inc.",
-      "currentPrice": 364.7,
-      "dayChange": 5.15,
-      "dayChangePercent": 1.43,
-      "previousClose": 368.12,
-      "changeFromClose": -3.42,
-      "changeFromClosePercent": -0.93,
-      "volume": 40216137,
+      "currentPrice": 349.02,
+      "dayChange": -10.56,
+      "dayChangePercent": -2.94,
+      "previousClose": 364.7,
+      "changeFromClose": -15.68,
+      "changeFromClosePercent": -4.3,
+      "volume": 37613326,
       "fiftyTwoWeekHigh": 498.83,
       "fiftyTwoWeekLow": 297.38,
-      "marketOpen": true,
+      "marketOpen": false,
       "historicalData": [
-        407.46,
         404.22,
         403.3,
         399.81,
@@ -278,10 +277,10 @@
         424.76,
         410.65,
         368.12,
-        364.7
+        364.7,
+        349.02
       ],
       "historicalDates": [
-        "2026-10-27",
         "2026-10-28",
         "2026-10-29",
         "2026-10-30",
@@ -310,7 +309,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ]
     }
   ]
