@@ -1,3 +1,1 @@
-STOCK ALERT: MSFT is down -2.7%
-STOCK ALERT: GOOGL is down -2.33%
-STOCK ALERT: TSLA is down -2.54%
+STOCK ALERT: TSLA is down -2.13%
