@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24 21:47:34 UTC",
+  "lastUpdated": "2026-12-25 02:06:00 UTC",
   "stocks": [
     {
       "ticker": "AAPL",
@@ -10,7 +10,7 @@
       "previousClose": 342.43,
       "changeFromClose": 3.24,
       "changeFromClosePercent": 0.95,
-      "volume": 12884293,
+      "volume": 12929927,
       "fiftyTwoWeekHigh": 360.83,
       "fiftyTwoWeekLow": 243.42,
       "marketOpen": false,
@@ -88,7 +88,7 @@
       "previousClose": 460.21,
       "changeFromClose": 6.42,
       "changeFromClosePercent": 1.4,
-      "volume": 7223103,
+      "volume": 7264202,
       "fiftyTwoWeekHigh": 559.15,
       "fiftyTwoWeekLow": 349.2,
       "marketOpen": false,
@@ -166,7 +166,7 @@
       "previousClose": 289.42,
       "changeFromClose": 3.49,
       "changeFromClosePercent": 1.21,
-      "volume": 13173169,
+      "volume": 13247148,
       "fiftyTwoWeekHigh": 408.61,
       "fiftyTwoWeekLow": 259.0,
       "marketOpen": false,
@@ -244,7 +244,7 @@
       "previousClose": 394.02,
       "changeFromClose": -0.5,
       "changeFromClosePercent": -0.13,
-      "volume": 13664500,
+      "volume": 13762933,
       "fiftyTwoWeekHigh": 489.09,
       "fiftyTwoWeekLow": 297.38,
       "marketOpen": false,
