@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26 08:28:22 UTC",
+  "lastUpdated": "2026-12-26 15:29:39 UTC",
   "stocks": [
     {
       "ticker": "AAPL",
@@ -245,7 +245,7 @@
       "changeFromClose": -0.5,
       "changeFromClosePercent": -0.13,
       "volume": 13762933,
-      "fiftyTwoWeekHigh": 489.09,
+      "fiftyTwoWeekHigh": 469.4,
       "fiftyTwoWeekLow": 297.38,
       "marketOpen": false,
       "historicalData": [
